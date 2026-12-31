@@ -23,4 +23,10 @@ module.exports = [
     link: 'https://github.com/redzjovi',
     avatar: 'https://avatars0.githubusercontent.com/u/18608616?s=300&u=425bed8e2597d0e7ff566b9dfb85e79b57582ee9&v=4',
   },
+  {
+    id: 'fwtr007',
+    name: 'Fajri Wildana',
+    link: 'https://kulikgithub.my.id/',
+    avatar: 'https://avatars.githubusercontent.com/u/289857556?v=4',
+  },
 ]
